@@ -1,0 +1,257 @@
+﻿C:\Users\Administrator\Desktop\AI-Trade-Brain\headless-verify.js:15:class BrainEngine {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\headless-verify.js:38:async function runTest() {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\final-audit.js:11:class AuditBrain {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\final-audit.js:39:async function runAudit() {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\test_meta8_autotuner.py:12:def test():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\test_meta6.py:12:def test():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\test_meta7_social.py:12:def test():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\test_meta11_urdu.py:5:def test():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\test_meta7_global.py:14:def test():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\test_meta7_global.py:24:    class MockDatetime(datetime):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\test_meta7_global.py:26:        def utcnow(cls):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\super.py:36:class SuperIntelligenceV6:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\super.py:45:    def __init__(self):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\super.py:71:    def load_memory(self):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\super.py:98:    def save_memory(self, trade_data):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\super.py:120:    def learn_from_web(self, query="forex trading signals today"):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\super.py:159:    def learn_from_youtube(self):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\super.py:194:    def watch_tradingview(self, symbol="BTCUSDT"):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\super.py:223:    def detect_patterns(self, market_data):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\super.py:252:    def classify_regime(self, market_data):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\super.py:269:    def ensemble_predict(self, market_data):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\super.py:319:    def analyze(self, market_data=None):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\super.py:364:    def learn_from_outcome(self, is_win):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\super.py:385:    def loop(self, iterations=10, interval=60):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\test_meta6_dynamic.py:13:def test():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\test_meta7.py:12:def test():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\test_meta6_full.py:12:def test():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\autotuner.py:5:class HyperParameterTuner:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\autotuner.py:10:    def __init__(self, memory):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\autotuner.py:13:    def tune(self):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:47:def ensure_data_dirs():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:55:def load_config():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:90:class AdvancedBrainMemory:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:92:    def __init__(self, filepath):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:96:    def _load(self):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:144:    def _default_structure(self):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:170:    def save(self):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:177:    def record_signal(self, signal):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:183:    def get_recent_signals(self, symbol, limit=5):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:186:    def record_pattern(self, pattern):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:192:    def record_regime(self, regime):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:198:    def update_meta_learning(self, accuracy):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:211:    def add_episodic_memory(self, episode):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:217:    def update_semantic_memory(self, concept, strength):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:224:    def record_outcome(self, outcome):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:230:    def record_timeframe_observation(self, observation):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:236:    def update_signal_status(self, signal_id, status, outcome=None):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:245:    def record_research(self, payload):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:251:    def record_external_source(self, source):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:257:    def update_learning_state(self, payload):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:261:    def update_data_stats(self, key, value):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:267:class PatternRecognizer:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:271:    def detect_patterns(price_history, rsi, volatility):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:308:class MarketRegimeClassifier:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:312:    def classify(trend, rsi, volatility, price_history=None):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:342:class EnsemblePredictor:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:346:    def predict(data, memory, patterns, regime, timeframe_observation):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:400:    def _rsi_strategy(data):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:410:    def _trend_strategy(data):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:420:    def _pattern_strategy(patterns):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:434:    def _regime_strategy(data, regime):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:445:    def _timeframe_strategy(timeframe_observation):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:455:    def _evolved_strategies(data, memory, regime):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:502:class MetaLearner:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:506:    def calibrate_confidence(raw_confidence, memory):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:513:class AutoUpgradeManager:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:517:    def update(memory):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:538:class ReinforcementLearner:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:542:    def _clamp(value, low=0.2, high=2.0):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:546:    def update_strategy_weights(memory, strategy_votes, outcome):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:621:    def _hash_embedding(text, dim=32):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:632:    def store_mistake_embedding(memory, signal, outcome):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:666:class MarketStatistics:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:669:    def calculate(memory, current_volatility):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:681:class MacroLiquidityObserver:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:684:    def observe(data):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:702:class SessionManager:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:707:    def get_current_session():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:719:    def get_volatility_expectation(session):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:726:class ConsciousnessStream:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:731:    def __init__(self, memory):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:739:    def update(self, outcome):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:754:    def get_risk_modifier(self):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:763:    def stream_of_consciousness(self):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:777:class GlobalLiquidityModel:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:783:    def analyze(data):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:806:class MicroLiquidity:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:811:    def analyze(data, volatility):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:830:class SentimentObserver:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:835:    def analyze(data):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:847:class MultiTimeframeObserver:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:851:    def observe(timeframes):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:902:def auto_fetch_data(config, memory):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:962:def historical_win_rate(memory):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:970:def compute_confidence(raw_confidence, memory, patterns, volatility, timeframe_observation):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:994:def penalize_patterns(memory, patterns):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:1005:def strategy_alignment_bonus(memory, patterns, regime, trend):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:1024:def analyze_market(data, memory):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:1219:    def generate_rationale(ensemble, calibrated_confidence, regime, patterns, symbol, top_risk, macro, global_liq, sentiment, session):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:1353:    def build_v6_layers():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:1366:        def mk_synapses(count, low=0.1, high=0.5):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\brain.py:1490:def apply_outcome(data, memory):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:74:function loadConfig() {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:89:function loadPaperState() {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:119:function savePaperState(state) {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:131:function resetRiskWindowIfNeeded() {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:136:function riskBlocked() {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:159:function tvEncode(payload) {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:163:function tvDecode(raw) {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:184:function tvCommand(name, ...params) {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:188:function mapTradingViewSymbol(symbol, exchange) {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:194:function connectTradingView() {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:279:function runPython(scriptPath, input) {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:310:function runPythonJob(scriptPath, input) {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:344:async function fetchTimeframe(symbol, interval, limit = 50) {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:367:async function buildAnalysis(symbol) {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:496:function calculateAnalytics() {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:640:function broadcastAlert(type, payload) {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:651:function createPaperTrade(signal, price) {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:700:async function closePaperTrade(trade, outcome, exitPrice) {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:737:async function monitorPaperTrades() {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:776:async function autoSignalLoop() {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:813:async function autoEvaluateSignals() {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:818:        const signals = (memory.signals || []).filter(s => s.status === 'ACTIVE');
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:864:async function runSupervisor() {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:869:async function runTrainer() {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:874:async function runYouTubeIngest() {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:888:function scheduleJobEveryMinutes(name, minutes, fn) {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:897:async function runNeuroevolution() {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:902:function resetSchedules() {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\index.js:910:async function verifyEndpoints() {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\portfolio_manager.py:4:class PortfolioManager:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\portfolio_manager.py:5:    def __init__(self, memory):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\portfolio_manager.py:9:    def get_correlation_risk(self, symbol, current_pairs):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\portfolio_manager.py:24:    def can_open_position(self, symbol, confidence, market_stats=None):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\portfolio_manager.py:41:    def calculate_position_size(balance, risk_params, confidence, market_stats=None):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\visual_analysis.py:19:def _fallback(symbol):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\visual_analysis.py:31:def run_visual_analysis(symbol):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\neuroevolution.py:21:class Genome:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\neuroevolution.py:22:    def __init__(self, id=None, weights=None, params=None, risk_params=None):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\neuroevolution.py:50:    def to_dict(self):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\neuroevolution.py:65:    def from_dict(data):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\neuroevolution.py:74:class NeuroevolutionEngine:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\neuroevolution.py:75:    def __init__(self, memory):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\neuroevolution.py:79:    def load_population(self):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\neuroevolution.py:85:    def save_population(self):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\neuroevolution.py:89:    def mutate(self, genome):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\neuroevolution.py:108:    def crossover(self, parent1, parent2):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\neuroevolution.py:123:    def evolve(self, current_volatility=0.02):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\neuroevolution.py:136:        def rank_score(g):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\neuroevolution.py:186:    def update_fitness(self):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\neuroevolution.py:194:    def prune_strategies(self):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\neuroevolution.py:226:def run():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\trainer.py:20:def load_config():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\trainer.py:29:def due(last_ts, interval_seconds):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\trainer.py:37:def run_trainer():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\ingest_youtube.py:22:def load_config():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\ingest_youtube.py:29:def ensure_dirs():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\ingest_youtube.py:33:def ingest():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\supervisor.py:19:def run_once():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\dataset_builder.py:20:def load_config():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\dataset_builder.py:29:def normalize_text(text: str) -> str:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\dataset_builder.py:34:def chunk_text(text: str, max_chars: int):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\dataset_builder.py:48:def load_documents():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\dataset_builder.py:57:def load_signals():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\dataset_builder.py:86:def run():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\strategy_generator.py:30:def load_config():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\strategy_generator.py:39:def load_texts():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\strategy_generator.py:48:def detect_themes(texts):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\strategy_generator.py:59:def generate_strategy(theme_counts):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\strategy_generator.py:80:def run():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\backtester.py:11:class AutonomousBacktester:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\backtester.py:12:    def __init__(self, memory):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\backtester.py:15:    def run_backtest(self, genome, data_points=100):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\backtester.py:48:def run():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\universal_scraper.py:6:class KnowledgeBase:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\universal_scraper.py:11:    def __init__(self, memory):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\universal_scraper.py:14:    def add_concept(self, category, concept):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\universal_scraper.py:29:class UniversalScraper:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\universal_scraper.py:34:    def __init__(self, knowledge_base):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\universal_scraper.py:37:    def scrape_continuously(self):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\universal_scraper.py:59:    def _browse_tech(self):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\universal_scraper.py:70:    def _browse_market(self):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\scrape_articles.py:21:def load_config():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\scrape_articles.py:28:def ensure_dirs():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\scrape_articles.py:32:def slugify(value: str) -> str:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\scrape_articles.py:37:def same_domain(a: str, b: str) -> bool:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\scrape_articles.py:44:def extract_text(html: str) -> str:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\scrape_articles.py:56:def crawl_site(base_url: str, max_pages: int, timeout: int, user_agent: str):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\scrape_articles.py:89:def run():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\researcher.py:7:class GoogleSearchOne:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\researcher.py:12:    def __init__(self):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\researcher.py:17:    def search(self, query):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\researcher.py:39:class NewsAggregator:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\researcher.py:44:    def __init__(self):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\researcher.py:51:    def fetch_latest(self):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\researcher.py:65:class DataSynthesizer:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\researcher.py:70:    def synthesize(search_results, news_headlines):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\researcher.py:94:class SocialListener:
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\researcher.py:98:    def __init__(self):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\researcher.py:101:    def listen(self, symbol):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\transcribe.py:17:def ensure_dirs():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\transcribe.py:20:def load_config():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\transcribe.py:29:def load_transcriber(cfg):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\transcribe.py:44:def list_audio_files():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\transcribe.py:54:def already_transcribed(audio_path: Path):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\transcribe.py:61:def transcribe_audio(transcriber, audio_path: Path, cfg):
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\transcribe.py:91:def run():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\train_embeddings.py:18:def load_config():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\train_embeddings.py:25:def load_documents():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\backend\workers\train_embeddings.py:45:def run():
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\lib\ict-module.ts:21:export async function processICTVideo(index: number): Promise<ICTConcept> {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\lib\real-engine.ts:13:export async function fetchKlines(symbol: string, interval: string = "15m", limit: number = 50): Promise<any[][]> {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\lib\real-engine.ts:24:export function calculateRSI(klines: any[][], period: number = 14): number {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\lib\real-engine.ts:45:export function detectFVG(klines: any[][]): boolean {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\lib\real-engine.ts:66:export function analyzeTrend(klines: any[][]): 'BULLISH' | 'BEARISH' | 'NEUTRAL' {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\lib\real-engine.ts:76:export async function getMarketAnalysis(symbol: string): Promise<MarketData> {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\lib\real-engine.ts:83:    const volatility = (high - low) / low;
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\lib\signal-engine.ts:38:export function generateRealSignal(
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\lib\signal-engine.ts:51:    const tpDist = (pair.includes("USDT") ? 0.03 : 0.003) * brainState.risk_appetite;
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\lib\signal-engine.ts:52:    const slDist = (pair.includes("USDT") ? 0.015 : 0.0015) / brainState.risk_appetite;
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\components\TradingChart.tsx:42:function TradingChart({ symbol = "BTC/USDT" }: TradingChartProps) {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\components\AIBrain.tsx:23:const normalizeBrainState = (raw?: BrainState | any): BrainState => {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\components\AIBrain.tsx:27:    const normalizeLayer = (layer: any, fallback: any) => ({
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\components\AIBrain.tsx:57:export default function AIBrain({ state, reviewAlerts = [], onDismissReview, onOpenTrade }: AIBrainProps) {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\lib\youtube-learner.ts:35:export async function fetchYouTubeInsights(): Promise<YouTubeInsight> {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\components\SignalCard.tsx:19:export default function SignalCard({ pair, type, entry, tp, sl, confidence, status, isVerified, onSelect }: SignalProps) {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\chat\page.tsx:6:export default function ChatPage() {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\chat\page.tsx:18:            const SpeechRecognition = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\chat\page.tsx:40:    const handleUserMessage = async (text: string) => {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\chat\page.tsx:68:    const speak = (text: string) => {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\chat\page.tsx:90:    const toggleListening = () => {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\trade-history\page.tsx:8:export default function TradeHistoryPage() {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\trade-history\page.tsx:15:  const fetchAnalytics = async () => {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\trade-history\page.tsx:27:    const fetchHistory = async () => {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\trade-history\page.tsx:83:  const formatTime = (value: number) => {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\trade-history\page.tsx:86:    const pad = (n: number) => String(n).padStart(2, "0");
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\trade-history\page.tsx:90:  const formatDuration = (start: number, end: number) => {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\trade-history\page.tsx:101:  const getTickInterval = (count: number) => {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\layout.tsx:20:export default function RootLayout({
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\page.tsx:20:export default function Home() {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\page.tsx:41:  const signalFilter = (s: Signal) => s.type !== "HOLD" && s.status !== "DISCARDED";
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\page.tsx:43:  const formatTs = (ts?: number) => {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\page.tsx:49:  const normalizeBrainState = (raw: any): BrainState => {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\page.tsx:53:    const normalizeLayer = (layer: any, fallback: any) => ({
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\page.tsx:100:    const trainingCycle = async () => {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\page.tsx:126:    const learnFromYoutube = async () => {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\page.tsx:150:    const analysisCycle = async () => {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\page.tsx:216:    const fetchPaper = async () => {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\page.tsx:237:    const fetchHistory = async () => {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\page.tsx:269:            const tfAlign = (signal as any)?.timeframe_observation?.alignment;
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\page.tsx:270:            const direction = (signal as any)?.trend || (signal as any)?.type;
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\page.tsx:271:            const visualConfirm = (signal as any)?.visual_direction
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\page.tsx:322:    const fetchSignals = async () => {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\page.tsx:348:    const dreamPass = async () => {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\page.tsx:362:  const markOutcome = async (signalId: number, outcome: "WIN" | "LOSS" | "BREAKEVEN") => {
+C:\Users\Administrator\Desktop\AI-Trade-Brain\src\app\api\market\route.ts:5:export async function GET(request: Request) {

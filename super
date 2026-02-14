@@ -1,0 +1,121 @@
+import requests, json, time, random
+from bs4 import BeautifulSoup
+from selenium import webdriver
+from selenium.webdriver.chrome.options import Options
+import numpy as np
+from datetime import datetime
+
+MEMORY_FILE = "brain_memory.json"
+
+class SuperIntelligence:
+
+    def __init__(self):
+        self.weights = {"trend":0.4,"pattern":0.3,"experience":0.3}
+        self.load_memory()
+
+    # ---------------- MEMORY ----------------
+
+    def load_memory(self):
+        try:
+            with open(MEMORY_FILE) as f:
+                self.memory = json.load(f)
+        except:
+            self.memory = []
+
+    def save_memory(self,data):
+        self.memory.append(data)
+        with open(MEMORY_FILE,"w") as f:
+            json.dump(self.memory,f,indent=2)
+
+    # ---------------- LEARNING FROM WEB ----------------
+
+    def learn_from_web(self,query="forex trading strategy"):
+        url = f"https://duckduckgo.com/html/?q={query}"
+        html = requests.get(url).text
+        soup = BeautifulSoup(html,"html.parser")
+        texts = [x.text for x in soup.find_all("a",limit=5)]
+        return texts
+
+    # ---------------- YOUTUBE KNOWLEDGE ----------------
+
+    def learn_from_youtube(self):
+        url="https://www.youtube.com/results?search_query=price+action+trading"
+        html=requests.get(url).text
+        return "price action concepts learned"
+
+    # ---------------- TRADINGVIEW VISION ----------------
+
+    def watch_tradingview(self):
+        options=Options()
+        options.add_argument("--headless")
+        driver=webdriver.Chrome(options=options)
+        driver.get("https://www.tradingview.com/chart/")
+        time.sleep(5)
+        screenshot="chart.png"
+        driver.save_screenshot(screenshot)
+        driver.quit()
+        return screenshot
+
+    # ---------------- THINKING ----------------
+
+    def analyze(self):
+        trend=random.uniform(-1,1)
+        pattern=random.uniform(0,1)
+        experience=len(self.memory)/100
+
+        score=(trend*self.weights["trend"]+
+              pattern*self.weights["pattern"]+
+              experience*self.weights["experience"])
+
+        signal="BUY" if score>0 else "SELL"
+        confidence=min(abs(score)*100,100)
+
+        return signal,confidence
+
+    # ---------------- LOSS LEARNING ----------------
+
+    def learn_from_loss(self):
+        self.weights["experience"]+=0.05
+        self.weights["pattern"]+=0.02
+
+    # ---------------- MAIN LOOP ----------------
+
+    def loop(self):
+
+        while True:
+
+            web=self.learn_from_web()
+            yt=self.learn_from_youtube()
+            chart=self.watch_tradingview()
+
+            signal,conf=self.analyze()
+
+            trade={
+                "time":str(datetime.now()),
+                "signal":signal,
+                "confidence":conf,
+                "weights":self.weights,
+                "thought":"visual+web consensus",
+            }
+
+            print("\n🧠 SIGNAL:",signal,"CONF:",round(conf,2))
+
+            self.save_memory(trade)
+
+            # simulate outcome
+            result=random.choice([1,-1])
+
+            if result<0:
+                print("❌ LOSS – upgrading brain")
+                self.learn_from_loss()
+            else:
+                print("✅ WIN")
+
+            print("Updated weights:",self.weights)
+
+            time.sleep(60)
+
+
+if __name__=="__main__":
+    brain=SuperIntelligence()
+    brain.loop()
